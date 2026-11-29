@@ -20,13 +20,13 @@ h2 = "0.4.20"
 hickory-resolver = { version = "0.26.3", features = ["dnssec-ring"] }
 http = "1.5.0"
 quinn = "0.11.12"
-rustls = { version = "0.23.45", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12", "logging"] }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 time = { version = "0.3.55", features = ["formatting"] }
-tokio = { version = "1.53.2", features = ["full"] }
+tokio = { version = "1.53.3", features = ["full"] }
 tokio-rustls = { version = "0.26.6", default-features = false, features = ["ring", "tls12", "logging"] }
-url = "2.5.8"
+url = "2.5.9"
 webpki-roots = "1.0.9"
 x509-parser = "0.18.1"
 
