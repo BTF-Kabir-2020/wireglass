@@ -3,7 +3,8 @@
 [![CI](https://github.com/BTF-Kabir-2020/wireglass/actions/workflows/ci.yml/badge.svg)](https://github.com/BTF-Kabir-2020/wireglass/actions/workflows/ci.yml)
 [![license](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
 
-Project page: https://ghourchiani.ir/projects/wireglass
+Author: [Mohammad Pouya Ghourchiani](https://ghourchiani.ir) (BTF Kabir) · Project page: https://ghourchiani.ir/projects/wireglass  
+Author: [Mohammad Pouya Ghourchiani](https://ghourchiani.ir) (BTF Kabir)
 
 > **See what the connection actually does.**
 > A local-only Rust CLI that measures DNS → TCP → TLS (ALPN) → HTTP/2 → HTTP/3, with separate, protocol-aware UDP connectivity diagnostics for STUN and QUIC.
